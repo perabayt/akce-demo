@@ -1,0 +1,15 @@
+{
+  "name": "AKÇE · Satın alma",
+  "short_name": "AKÇE",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#f3f5f8",
+  "theme_color": "#a24a14",
+  "icons": [
+    { "src": "logo-kutu-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "logo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "logo-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "logo.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

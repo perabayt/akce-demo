@@ -1,0 +1,36 @@
+{
+  "surum": "2026-12-28T06:55-a2xkw",
+  "uretim": "2026-12-28T06:55:00.000Z",
+  "parcalar": [
+    {
+      "anahtar": "personel",
+      "dosya": "personel.json",
+      "kayit": 10865,
+      "bayt": 7604424
+    },
+    {
+      "anahtar": "katalog",
+      "dosya": "katalog.json",
+      "kayit": 884,
+      "bayt": 180600
+    },
+    {
+      "anahtar": "tedarikciler",
+      "dosya": "tedarikciler.json",
+      "kayit": 180,
+      "bayt": 135444
+    },
+    {
+      "anahtar": "talepler",
+      "dosya": "talepler.json",
+      "kayit": 2403,
+      "bayt": 8984552
+    },
+    {
+      "anahtar": "butce",
+      "dosya": "butce.json",
+      "kayit": 218,
+      "bayt": 27972
+    }
+  ]
+}
